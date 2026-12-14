@@ -1,0 +1,1 @@
+window.cinemaConfig={"apiKey": "AIzaSyCQAvI1oSiWN6h6Sh0T_jwBE0bw6SrOYdk", "authDomain": "black-cat-cinema.firebaseapp.com", "projectId": "black-cat-cinema", "storageBucket": "black-cat-cinema.firebasestorage.app", "messagingSenderId": "295449486936", "appId": "1:295449486936:web:46340c1e5d887c2e648c2d"};
